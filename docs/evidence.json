@@ -1,0 +1,861 @@
+{
+  "full_baseline": {
+    "current": {
+      "orders": 1500,
+      "accepted": 1469,
+      "due_orders": 1429,
+      "due_full": 1296,
+      "due_ontime": 1015,
+      "throughput": 1303,
+      "backlog": 166,
+      "due_units": 45629,
+      "delivered_due_units": 44025,
+      "delivery_lead": 7.497313891020721,
+      "cash_lead": 52.53373015873016,
+      "backlog_age": 106.09638554216868,
+      "wait_dispatch": 3.8705388383484953,
+      "transit_span": 3.624712202609363,
+      "invoices": 1448,
+      "mismatch_invoices": 122,
+      "invoiced_orders": 1448,
+      "settled_orders": 1008,
+      "first_pass_orders": 1290,
+      "revenue": 6868267.97,
+      "gross_margin_proxy": 2318454.97,
+      "outstanding": 1892772.04,
+      "overdue": 917088.56,
+      "revenue_at_risk": 450870.36999999994,
+      "resolution_days": 1102,
+      "resolved_disputes": 79,
+      "cases": 1136,
+      "affected": 700,
+      "exception_cost": 50205,
+      "otif": 71.03,
+      "on_time": 78.32,
+      "fill_rate": 96.48,
+      "exception_rate": 46.67,
+      "invoice_accuracy": 91.57,
+      "mismatch_rate": 8.43,
+      "first_pass": 89.09,
+      "dispute_resolution": 13.95,
+      "margin_pct": 33.76,
+      "dso_ar": 1892772.04,
+      "dso_sales": 2089905.91,
+      "dso": 81.51
+    },
+    "previous": {
+      "orders": 0,
+      "accepted": 0,
+      "due_orders": 0,
+      "due_full": 0,
+      "due_ontime": 0,
+      "throughput": 0,
+      "backlog": 0,
+      "due_units": null,
+      "delivered_due_units": null,
+      "delivery_lead": null,
+      "cash_lead": null,
+      "backlog_age": null,
+      "wait_dispatch": null,
+      "transit_span": null,
+      "invoices": 0,
+      "mismatch_invoices": 0,
+      "invoiced_orders": 0,
+      "settled_orders": 0,
+      "first_pass_orders": 0,
+      "revenue": 0.0,
+      "gross_margin_proxy": 0.0,
+      "outstanding": 0.0,
+      "overdue": 0.0,
+      "revenue_at_risk": 0.0,
+      "resolution_days": 0,
+      "resolved_disputes": 0,
+      "cases": 0,
+      "affected": 0,
+      "exception_cost": 0,
+      "otif": null,
+      "on_time": null,
+      "fill_rate": null,
+      "exception_rate": null,
+      "invoice_accuracy": null,
+      "mismatch_rate": null,
+      "first_pass": null,
+      "dispute_resolution": null,
+      "margin_pct": null,
+      "dso_ar": 1892772.04,
+      "dso_sales": 2089905.91,
+      "dso": 81.51
+    },
+    "period": {
+      "start": "2026-01-01",
+      "end": "2026-09-30",
+      "previous_start": "2025-04-03",
+      "previous_end": "2025-12-31",
+      "snapshot": "2026-09-30"
+    },
+    "pareto": [
+      {
+        "type": "Late delivery",
+        "cases": 281,
+        "estimated_cost": 9835,
+        "exposure": 1334208.6600000006
+      },
+      {
+        "type": "Overdue invoice",
+        "cases": 233,
+        "estimated_cost": 9320,
+        "exposure": 917088.56
+      },
+      {
+        "type": "Stockout",
+        "cases": 169,
+        "estimated_cost": 9295,
+        "exposure": 69338.97
+      },
+      {
+        "type": "Delivery shortfall",
+        "cases": 133,
+        "estimated_cost": 9310,
+        "exposure": 235196.93
+      },
+      {
+        "type": "Partial payment",
+        "cases": 123,
+        "estimated_cost": 3075,
+        "exposure": 382932.24000000017
+      },
+      {
+        "type": "Price mismatch",
+        "cases": 80,
+        "estimated_cost": 3600,
+        "exposure": 412604.47000000003
+      },
+      {
+        "type": "Quantity mismatch",
+        "cases": 45,
+        "estimated_cost": 2025,
+        "exposure": 232526.34000000003
+      },
+      {
+        "type": "Duplicate invoice",
+        "cases": 41,
+        "estimated_cost": 3280,
+        "exposure": 207105.12999999998
+      },
+      {
+        "type": "Cancellation",
+        "cases": 31,
+        "estimated_cost": 465,
+        "exposure": 159246.02000000002
+      }
+    ],
+    "severity": [
+      {
+        "severity": "Critical",
+        "cases": 41,
+        "affected": 41,
+        "estimated_cost": 3280
+      },
+      {
+        "severity": "High",
+        "cases": 660,
+        "affected": 537,
+        "estimated_cost": 33550
+      },
+      {
+        "severity": "Medium",
+        "cases": 435,
+        "affected": 411,
+        "estimated_cost": 13375
+      }
+    ],
+    "warehouses": [
+      {
+        "warehouse": "Lille North",
+        "orders": 321,
+        "stockouts": 23,
+        "due": 302,
+        "success": 224,
+        "delivery_days": 7.146428571428571
+      },
+      {
+        "warehouse": "Lyon Central",
+        "orders": 708,
+        "stockouts": 55,
+        "due": 680,
+        "success": 509,
+        "delivery_days": 7.202247191011236
+      },
+      {
+        "warehouse": "Tours West",
+        "orders": 471,
+        "stockouts": 91,
+        "due": 447,
+        "success": 282,
+        "delivery_days": 8.2025
+      }
+    ],
+    "aging": [
+      {
+        "aging_bucket": "Current",
+        "amount": 975683.48,
+        "invoices": 207
+      },
+      {
+        "aging_bucket": "1–30",
+        "amount": 259110.99,
+        "invoices": 63
+      },
+      {
+        "aging_bucket": "31–60",
+        "amount": 100406.92,
+        "invoices": 28
+      },
+      {
+        "aging_bucket": "61–90",
+        "amount": 96652.41,
+        "invoices": 25
+      },
+      {
+        "aging_bucket": "90+",
+        "amount": 460918.24,
+        "invoices": 117
+      }
+    ],
+    "monthly": [
+      {
+        "month": "2026-01",
+        "orders": 189,
+        "revenue": 987339.28,
+        "overdue": 149638.5,
+        "due": 187,
+        "success": 142
+      },
+      {
+        "month": "2026-02",
+        "orders": 135,
+        "revenue": 628560.18,
+        "overdue": 114045.34,
+        "due": 131,
+        "success": 90
+      },
+      {
+        "month": "2026-03",
+        "orders": 176,
+        "revenue": 859870.29,
+        "overdue": 95129.7,
+        "due": 173,
+        "success": 124
+      },
+      {
+        "month": "2026-04",
+        "orders": 162,
+        "revenue": 747927.76,
+        "overdue": 56362.45,
+        "due": 159,
+        "success": 110
+      },
+      {
+        "month": "2026-05",
+        "orders": 163,
+        "revenue": 750971.1,
+        "overdue": 62614.44,
+        "due": 157,
+        "success": 109
+      },
+      {
+        "month": "2026-06",
+        "orders": 198,
+        "revenue": 815677.01,
+        "overdue": 123502.27,
+        "due": 193,
+        "success": 138
+      },
+      {
+        "month": "2026-07",
+        "orders": 165,
+        "revenue": 757369.57,
+        "overdue": 158102.01,
+        "due": 164,
+        "success": 110
+      },
+      {
+        "month": "2026-08",
+        "orders": 148,
+        "revenue": 607489.57,
+        "overdue": 157693.85,
+        "due": 144,
+        "success": 100
+      },
+      {
+        "month": "2026-09",
+        "orders": 164,
+        "revenue": 713063.21,
+        "overdue": 0.0,
+        "due": 121,
+        "success": 92
+      }
+    ],
+    "backlog_buckets": [
+      {
+        "bucket": "0–7",
+        "orders": 34
+      },
+      {
+        "bucket": "8–30",
+        "orders": 14
+      },
+      {
+        "bucket": "31+",
+        "orders": 118
+      }
+    ],
+    "products": [
+      {
+        "product": "Bearing 12",
+        "orders": 88,
+        "affected": 53
+      },
+      {
+        "product": "Bearing 18",
+        "orders": 80,
+        "affected": 51
+      },
+      {
+        "product": "Fastener 16",
+        "orders": 88,
+        "affected": 46
+      },
+      {
+        "product": "Filter 23",
+        "orders": 95,
+        "affected": 46
+      },
+      {
+        "product": "Sensor 21",
+        "orders": 100,
+        "affected": 46
+      },
+      {
+        "product": "Fastener 34",
+        "orders": 99,
+        "affected": 45
+      },
+      {
+        "product": "Sensor 27",
+        "orders": 83,
+        "affected": 45
+      },
+      {
+        "product": "Sensor 09",
+        "orders": 98,
+        "affected": 43
+      },
+      {
+        "product": "Sensor 33",
+        "orders": 97,
+        "affected": 43
+      },
+      {
+        "product": "Filter 29",
+        "orders": 78,
+        "affected": 42
+      },
+      {
+        "product": "Cable 20",
+        "orders": 72,
+        "affected": 41
+      },
+      {
+        "product": "Bearing 06",
+        "orders": 88,
+        "affected": 40
+      }
+    ],
+    "customers": [
+      {
+        "customer": "Fictional Account 008",
+        "orders": 21,
+        "affected": 11,
+        "overdue": 44222.68
+      },
+      {
+        "customer": "Fictional Account 028",
+        "orders": 18,
+        "affected": 10,
+        "overdue": 35876.01
+      },
+      {
+        "customer": "Fictional Account 076",
+        "orders": 18,
+        "affected": 9,
+        "overdue": 27733.84
+      },
+      {
+        "customer": "Fictional Account 016",
+        "orders": 15,
+        "affected": 11,
+        "overdue": 26700.66
+      },
+      {
+        "customer": "Fictional Account 052",
+        "orders": 19,
+        "affected": 11,
+        "overdue": 26560.45
+      },
+      {
+        "customer": "Fictional Account 066",
+        "orders": 20,
+        "affected": 12,
+        "overdue": 24560.95
+      },
+      {
+        "customer": "Fictional Account 068",
+        "orders": 20,
+        "affected": 11,
+        "overdue": 24512.05
+      },
+      {
+        "customer": "Fictional Account 023",
+        "orders": 18,
+        "affected": 9,
+        "overdue": 23665.02
+      },
+      {
+        "customer": "Fictional Account 013",
+        "orders": 22,
+        "affected": 13,
+        "overdue": 22547.61
+      },
+      {
+        "customer": "Fictional Account 006",
+        "orders": 23,
+        "affected": 15,
+        "overdue": 22395.41
+      },
+      {
+        "customer": "Fictional Account 058",
+        "orders": 26,
+        "affected": 10,
+        "overdue": 20994.99
+      },
+      {
+        "customer": "Fictional Account 017",
+        "orders": 20,
+        "affected": 14,
+        "overdue": 20777.33
+      }
+    ]
+  },
+  "default_cohort": {
+    "current": {
+      "orders": 477,
+      "accepted": 469,
+      "due_orders": 429,
+      "due_full": 381,
+      "due_ontime": 302,
+      "throughput": 388,
+      "backlog": 81,
+      "due_units": 13540,
+      "delivered_due_units": 12883,
+      "delivery_lead": 7.319587628865979,
+      "cash_lead": 45.024096385542165,
+      "backlog_age": 30.82716049382716,
+      "wait_dispatch": 3.770642201834862,
+      "transit_span": 3.551546391752577,
+      "invoices": 448,
+      "mismatch_invoices": 33,
+      "invoiced_orders": 448,
+      "settled_orders": 166,
+      "first_pass_orders": 408,
+      "revenue": 2077922.35,
+      "gross_margin_proxy": 706228.35,
+      "outstanding": 1291479.34,
+      "overdue": 315795.86,
+      "revenue_at_risk": 307671.92,
+      "resolution_days": 212,
+      "resolved_disputes": 19,
+      "cases": 336,
+      "affected": 212,
+      "exception_cost": 15250,
+      "otif": 70.4,
+      "on_time": 79.27,
+      "fill_rate": 95.15,
+      "exception_rate": 44.44,
+      "invoice_accuracy": 92.63,
+      "mismatch_rate": 7.37,
+      "first_pass": 91.07,
+      "dispute_resolution": 11.16,
+      "margin_pct": 33.99,
+      "dso_ar": 1892772.04,
+      "dso_sales": 2089905.91,
+      "dso": 81.51
+    },
+    "previous": {
+      "orders": 524,
+      "accepted": 510,
+      "due_orders": 510,
+      "due_full": 466,
+      "due_ontime": 358,
+      "throughput": 466,
+      "backlog": 44,
+      "due_units": 15821,
+      "delivered_due_units": 15338,
+      "delivery_lead": 7.723175965665236,
+      "cash_lead": 53.05909090909091,
+      "backlog_age": 131.5909090909091,
+      "wait_dispatch": 4.177514792899408,
+      "transit_span": 3.5987124463519313,
+      "invoices": 510,
+      "mismatch_invoices": 46,
+      "invoiced_orders": 510,
+      "settled_orders": 440,
+      "first_pass_orders": 451,
+      "revenue": 2318571.6,
+      "gross_margin_proxy": 773506.6,
+      "outstanding": 242479.16,
+      "overdue": 242479.16,
+      "revenue_at_risk": 66220.2,
+      "resolution_days": 523,
+      "resolved_disputes": 35,
+      "cases": 396,
+      "affected": 247,
+      "exception_cost": 17265,
+      "otif": 70.2,
+      "on_time": 76.82,
+      "fill_rate": 96.95,
+      "exception_rate": 47.14,
+      "invoice_accuracy": 90.98,
+      "mismatch_rate": 9.02,
+      "first_pass": 88.43,
+      "dispute_resolution": 14.94,
+      "margin_pct": 33.36,
+      "dso_ar": 1892772.04,
+      "dso_sales": 2089905.91,
+      "dso": 81.51
+    },
+    "period": {
+      "start": "2026-07-01",
+      "end": "2026-09-30",
+      "previous_start": "2026-03-31",
+      "previous_end": "2026-06-30",
+      "snapshot": "2026-09-30"
+    },
+    "pareto": [
+      {
+        "type": "Late delivery",
+        "cases": 79,
+        "estimated_cost": 2765,
+        "exposure": 359112.29
+      },
+      {
+        "type": "Overdue invoice",
+        "cases": 75,
+        "estimated_cost": 3000,
+        "exposure": 315795.86
+      },
+      {
+        "type": "Stockout",
+        "cases": 59,
+        "estimated_cost": 3245,
+        "exposure": 48409.19999999999
+      },
+      {
+        "type": "Delivery shortfall",
+        "cases": 48,
+        "estimated_cost": 3360,
+        "exposure": 100371.52000000003
+      },
+      {
+        "type": "Partial payment",
+        "cases": 25,
+        "estimated_cost": 625,
+        "exposure": 84811.84
+      },
+      {
+        "type": "Price mismatch",
+        "cases": 24,
+        "estimated_cost": 1080,
+        "exposure": 124352.20999999995
+      },
+      {
+        "type": "Quantity mismatch",
+        "cases": 11,
+        "estimated_cost": 495,
+        "exposure": 51187.16
+      },
+      {
+        "type": "Cancellation",
+        "cases": 8,
+        "estimated_cost": 120,
+        "exposure": 43492.29
+      },
+      {
+        "type": "Duplicate invoice",
+        "cases": 7,
+        "estimated_cost": 560,
+        "exposure": 33783.78
+      }
+    ],
+    "severity": [
+      {
+        "severity": "Critical",
+        "cases": 7,
+        "affected": 7,
+        "estimated_cost": 560
+      },
+      {
+        "severity": "High",
+        "cases": 217,
+        "affected": 173,
+        "estimated_cost": 11180
+      },
+      {
+        "severity": "Medium",
+        "cases": 112,
+        "affected": 109,
+        "estimated_cost": 3510
+      }
+    ],
+    "warehouses": [
+      {
+        "warehouse": "Lille North",
+        "orders": 100,
+        "stockouts": 8,
+        "due": 89,
+        "success": 66,
+        "delivery_days": 6.275
+      },
+      {
+        "warehouse": "Lyon Central",
+        "orders": 227,
+        "stockouts": 19,
+        "due": 206,
+        "success": 154,
+        "delivery_days": 7.069148936170213
+      },
+      {
+        "warehouse": "Tours West",
+        "orders": 150,
+        "stockouts": 32,
+        "due": 134,
+        "success": 82,
+        "delivery_days": 8.408333333333333
+      }
+    ],
+    "aging": [
+      {
+        "aging_bucket": "Current",
+        "amount": 975683.48,
+        "invoices": 207
+      },
+      {
+        "aging_bucket": "1–30",
+        "amount": 259110.99,
+        "invoices": 63
+      },
+      {
+        "aging_bucket": "31–60",
+        "amount": 56684.87,
+        "invoices": 12
+      }
+    ],
+    "monthly": [
+      {
+        "month": "2026-07",
+        "orders": 165,
+        "revenue": 757369.57,
+        "overdue": 158102.01,
+        "due": 164,
+        "success": 110
+      },
+      {
+        "month": "2026-08",
+        "orders": 148,
+        "revenue": 607489.57,
+        "overdue": 157693.85,
+        "due": 144,
+        "success": 100
+      },
+      {
+        "month": "2026-09",
+        "orders": 164,
+        "revenue": 713063.21,
+        "overdue": 0.0,
+        "due": 121,
+        "success": 92
+      }
+    ],
+    "backlog_buckets": [
+      {
+        "bucket": "0–7",
+        "orders": 34
+      },
+      {
+        "bucket": "8–30",
+        "orders": 14
+      },
+      {
+        "bucket": "31+",
+        "orders": 33
+      }
+    ],
+    "products": [
+      {
+        "product": "Sensor 33",
+        "orders": 35,
+        "affected": 19
+      },
+      {
+        "product": "Bearing 18",
+        "orders": 23,
+        "affected": 16
+      },
+      {
+        "product": "Fastener 10",
+        "orders": 28,
+        "affected": 16
+      },
+      {
+        "product": "Sensor 21",
+        "orders": 36,
+        "affected": 16
+      },
+      {
+        "product": "Bearing 12",
+        "orders": 32,
+        "affected": 15
+      },
+      {
+        "product": "Cable 08",
+        "orders": 25,
+        "affected": 15
+      },
+      {
+        "product": "Cable 14",
+        "orders": 32,
+        "affected": 15
+      },
+      {
+        "product": "Filter 23",
+        "orders": 35,
+        "affected": 15
+      },
+      {
+        "product": "Sensor 09",
+        "orders": 33,
+        "affected": 15
+      },
+      {
+        "product": "Valve 07",
+        "orders": 32,
+        "affected": 15
+      },
+      {
+        "product": "Fastener 04",
+        "orders": 30,
+        "affected": 14
+      },
+      {
+        "product": "Fastener 34",
+        "orders": 27,
+        "affected": 13
+      }
+    ],
+    "customers": [
+      {
+        "customer": "Fictional Account 028",
+        "orders": 6,
+        "affected": 5,
+        "overdue": 29931.69
+      },
+      {
+        "customer": "Fictional Account 068",
+        "orders": 8,
+        "affected": 4,
+        "overdue": 19065.73
+      },
+      {
+        "customer": "Fictional Account 058",
+        "orders": 12,
+        "affected": 7,
+        "overdue": 19047.35
+      },
+      {
+        "customer": "Fictional Account 008",
+        "orders": 6,
+        "affected": 2,
+        "overdue": 17325.34
+      },
+      {
+        "customer": "Fictional Account 075",
+        "orders": 4,
+        "affected": 3,
+        "overdue": 16694.9
+      },
+      {
+        "customer": "Fictional Account 016",
+        "orders": 5,
+        "affected": 4,
+        "overdue": 13747.92
+      },
+      {
+        "customer": "Fictional Account 052",
+        "orders": 6,
+        "affected": 3,
+        "overdue": 11083.1
+      },
+      {
+        "customer": "Fictional Account 057",
+        "orders": 8,
+        "affected": 6,
+        "overdue": 10999.98
+      },
+      {
+        "customer": "Fictional Account 055",
+        "orders": 10,
+        "affected": 5,
+        "overdue": 10969.71
+      },
+      {
+        "customer": "Fictional Account 076",
+        "orders": 5,
+        "affected": 1,
+        "overdue": 10454.72
+      },
+      {
+        "customer": "Fictional Account 054",
+        "orders": 3,
+        "affected": 2,
+        "overdue": 9859.26
+      },
+      {
+        "customer": "Fictional Account 015",
+        "orders": 6,
+        "affected": 3,
+        "overdue": 9317.12
+      }
+    ]
+  },
+  "full_dashboard_query_seconds": 1.631,
+  "quality": [
+    [
+      "shipments",
+      "duplicate source key",
+      1,
+      "exact duplicate removed; conflicting keys rejected"
+    ],
+    [
+      "shipments",
+      "invalid chronology / quantity outlier",
+      2,
+      "quarantine"
+    ],
+    [
+      "shipments",
+      "missing actual delivery",
+      28,
+      "keep null; never assume delivered"
+    ]
+  ]
+}

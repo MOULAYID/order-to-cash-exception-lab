@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Order-to-Cash Exception Lab</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">F</div>
+        <div>Flowline<span>O2C EXCEPTION LAB</span></div>
+      </div>
+      <div class="nav-label">WORKSPACE</div>
+      <nav aria-label="Dashboard sections">
+        <button data-tab="overview" class="selected">
+          <span aria-hidden="true">▦</span> Overview</button
+        ><button data-tab="process">
+          <span aria-hidden="true">⇄</span> Process performance</button
+        ><button data-tab="queue">
+          <span aria-hidden="true">▤</span> Exception queue
+          <b id="nav-count" aria-hidden="true">—</b></button
+        ><button data-tab="finance">
+          <span aria-hidden="true">◈</span> Cash & revenue</button
+        ><button data-tab="scenario">
+          <span aria-hidden="true">◉</span> Improvement lab</button
+        ><button data-tab="quality">
+          <span aria-hidden="true">✓</span> Data assurance
+        </button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="dot"></div>
+        <div>
+          Simulation environment<small>Fictional data · Local only</small>
+        </div>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="crumb">
+          Analytics workspace <span>/</span>
+          <strong id="crumb">Overview</strong>
+        </div>
+        <div class="top-right">
+          <span class="live"><i></i> Snapshot: 30 Sep 2026</span
+          ><span class="avatar" aria-label="Demo analyst">BA</span>
+        </div>
+      </header>
+      <main id="main">
+        <div class="heading">
+          <div>
+            <div class="eyebrow">ORDER-TO-CASH OPERATIONS</div>
+            <h1 id="page-title">Executive overview</h1>
+            <p id="subtitle">
+              From order intake to collection — identify where value gets stuck.
+            </p>
+          </div>
+          <div class="synthetic">◇ SYNTHETIC DATA</div>
+        </div>
+        <form id="filters" class="filters">
+          <label
+            >From<input
+              type="date"
+              id="start"
+              value="2026-07-01"
+              required /></label
+          ><label
+            >To<input
+              type="date"
+              id="end"
+              value="2026-09-30"
+              max="2026-09-30"
+              required /></label
+          ><label
+            >Warehouse<select id="warehouse">
+              <option value="">All warehouses</option>
+            </select></label
+          ><label
+            >Customer<select id="customer">
+              <option value="">All customers</option>
+            </select></label
+          ><label
+            >Product<select id="product">
+              <option value="">All products</option>
+            </select></label
+          ><button class="primary" type="submit">Apply filters</button
+          ><button type="button" class="quiet" id="reset">Reset</button>
+        </form>
+        <div id="feedback" role="status" aria-live="polite"></div>
+        <div id="content" aria-busy="true">
+          <div class="empty">Loading your operating picture…</div>
+        </div>
+        <footer>
+          Flowline / Order-to-Cash Exception Lab · Fictional B2B distributor ·
+          Metrics are as of 30 Sep 2026 · EUR · Cohort-based reporting.
+        </footer>
+      </main>
+    </div>
+    <dialog id="detail"><div id="detail-content"></div></dialog>
+    <script src="/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+test_dashboard_and_case_lifecycle (__main__.BrowserAcceptance.test_dashboard_and_case_lifecycle) ... 127.0.0.1 - - [30/Dec/2026 21:31:12] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 21:31:12] "GET /style.css HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 21:31:12] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 21:31:12] "GET /api/options HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 21:31:14] "GET /api/dashboard?start=2026-07-01&end=2026-09-30&warehouse=&customer=&product= HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 21:31:16] "GET /api/dashboard?start=2026-07-01&end=2026-09-30&warehouse=W2&customer=&product= HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 21:31:17] "GET /api/dashboard?start=2026-07-01&end=2026-09-30&warehouse=&customer=&product= HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 21:31:19] "GET /api/history?id=O00763%3ADuplicate+invoice HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 21:31:19] "GET /api/order?id=O00763 HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 21:31:20] "POST /api/workflow HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 21:31:21] "GET /api/dashboard?start=2026-07-01&end=2026-09-30&warehouse=&customer=&product= HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 21:31:22] "GET /api/history?id=O00763%3ADuplicate+invoice HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 21:31:22] "GET /api/order?id=O00763 HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 21:31:22] "POST /api/workflow HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 21:31:24] "GET /api/dashboard?start=2026-07-01&end=2026-09-30&warehouse=&customer=&product= HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 21:31:24] "GET /api/history?id=O00763%3ADuplicate+invoice HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 21:31:24] "GET /api/order?id=O00763 HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 21:31:24] "POST /api/workflow HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 21:31:26] "GET /api/dashboard?start=2026-07-01&end=2026-09-30&warehouse=&customer=&product= HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 21:31:26] "GET /api/history?id=O00763%3ADuplicate+invoice HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 21:31:27] "GET /api/order?id=O00763 HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 21:31:27] "POST /api/workflow HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 21:31:28] "GET /api/dashboard?start=2026-07-01&end=2026-09-30&warehouse=&customer=&product= HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 21:31:29] "GET /api/history?id=O00763%3ADuplicate+invoice HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 21:31:29] "GET /api/order?id=O00763 HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 21:31:30] "GET /api/dashboard?start=2025-01-01&end=2025-02-01&warehouse=&customer=&product= HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 21:31:32] "GET /api/dashboard?start=2026-07-01&end=2026-09-30&warehouse=&customer=&product= HTTP/1.1" 200 -
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 22.815s
+
+OK

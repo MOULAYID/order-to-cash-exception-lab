@@ -1,0 +1,28 @@
+test_boundary_and_duplicate (test_lab.KnownAnswerTests.test_boundary_and_duplicate) ... ok
+test_exception_metrics (test_lab.KnownAnswerTests.test_exception_metrics) ... ok
+test_finance_metrics (test_lab.KnownAnswerTests.test_finance_metrics) ... ok
+test_service_metrics (test_lab.KnownAnswerTests.test_service_metrics) ... ok
+test_api_routes_and_validation (test_lab.SeedTests.test_api_routes_and_validation) ... 127.0.0.1 - - [30/Dec/2026 21:31:13] "GET /api/options HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 21:31:15] "GET /api/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 21:31:15] "GET /api/order?id=O00763 HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 21:31:15] "GET /api/history?id=O00763:Duplicate%20invoice HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 21:31:15] "POST /api/workflow HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 21:31:15] "POST /api/workflow HTTP/1.1" 400 -
+127.0.0.1 - - [30/Dec/2026 21:31:15] "GET /api/dashboard?end=2026-10-01 HTTP/1.1" 400 -
+ok
+test_dedup_quarantine_and_nulls (test_lab.SeedTests.test_dedup_quarantine_and_nulls) ... ok
+test_dso_independent_of_order_cohort (test_lab.SeedTests.test_dso_independent_of_order_cohort) ... ok
+test_empty_and_invalid_filters (test_lab.SeedTests.test_empty_and_invalid_filters) ... ok
+test_financial_reconciliation (test_lab.SeedTests.test_financial_reconciliation) ... ok
+test_ground_truth_exact_match (test_lab.SeedTests.test_ground_truth_exact_match) ... ok
+test_many_to_many_allocations_conserve_cash (test_lab.SeedTests.test_many_to_many_allocations_conserve_cash) ... ok
+test_order_and_line_grain (test_lab.SeedTests.test_order_and_line_grain) ... ok
+test_referential_integrity (test_lab.SeedTests.test_referential_integrity) ... ok
+test_seed_reproducibility (test_lab.SeedTests.test_seed_reproducibility) ... ok
+test_weighted_totals_and_filter (test_lab.SeedTests.test_weighted_totals_and_filter) ... ok
+test_workflow_history_and_stale_version (test_lab.SeedTests.test_workflow_history_and_stale_version) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 16.246s
+
+OK
