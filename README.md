@@ -1,6 +1,6 @@
 # Order-to-Cash Exception Lab
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![Python](https://img.shields.io/badge/Python-3.12-blue.svg)](requirements.txt)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![Python](https://img.shields.io/badge/Python-3.12-blue.svg)](requirements.txt) [![CI](https://github.com/MOULAYID/order-to-cash-exception-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/MOULAYID/order-to-cash-exception-lab/actions/workflows/ci.yml)
 
 **Portfolio project by [Moulay Idris DAOUADI](https://github.com/MOULAYID).**
 
@@ -8,7 +8,11 @@
 
 A recruiter-ready Business Analysis + Analytics Engineering portfolio project for a fictional B2B distributor, Flowline Distribution. This is a documented simulation — no client engagement, production operation, actual savings or real personal data.
 
-![Executive overview](screenshots/overview.png)
+**[Open the interactive public dashboard](https://moulayid.github.io/order-to-cash-exception-lab/demo/)** · No installation required.
+
+[![Executive overview](screenshots/overview.png)](https://moulayid.github.io/order-to-cash-exception-lab/demo/)
+
+The public demo uses the same fixed fictional snapshot and DuckDB-derived facts, with client-side cohort aggregation and browser-local case history. The local Python/DuckDB app remains the reference implementation and supports persistent server-side workflow testing. No user or client data is uploaded or transmitted.
 
 ## Business problem
 
@@ -58,7 +62,16 @@ python -m tests.browser_acceptance
 # Existing compatible Chromium: set CHROMIUM_PATH to its absolute executable path.
 ~~~
 
-[Verification report](docs/09-verification.md) contains exact executed results and limitations. Browser test generates screenshots and uses a temporary DB; it does not modify demo case history.
+[Verification report](docs/09-verification.md) contains exact executed results and limitations. The [public demo notes](docs/demo-verification.md) describe the hosted static adapter and parity checks.
+
+~~~sh
+# Optional static demo verification with Node.js
+node tests/public_demo.test.cjs
+# Rebuild the static export from a fresh synthetic database
+python -m scripts.export_public_demo
+~~~
+
+Browser test generates screenshots and uses a temporary DB; it does not modify demo case history.
 
 ## Demo workflow
 
@@ -122,14 +135,14 @@ web/           static browser interface
 tests/         deterministic fixtures, integration, optional browser acceptance
 docs/          business analysis, data, UAT, verification and demo artifacts
 screenshots/   actual captured browser demo views
-scripts/       reproducible evidence export
+scripts/       reproducible evidence and public demo export
 ~~~
 
 ## Limitations and future work
 
 Snapshot cohort comparison is descriptive because earlier orders have longer observed follow-up. Duplicate matching is an exact signature candidate, not confirmed error; production review must handle legitimate installments, near-duplicates and original promise history. Product cohort selection includes complete orders and overlap; case exposure not additive. No live ERP, tax/FX, opening AR, production auth/backups, actual labor time or causal effect. Workflow resolution changes case state only. The business case projects modeled cost avoidance under explicit assumptions. See pilot and change plan.
 
-## Suggested repository topics
+## Repository topics
 
 business-analysis · order-to-cash · process-improvement · sql · data-analytics · business-intelligence · requirements-engineering · uat · bpmn · duckdb · analytics-engineering
 
