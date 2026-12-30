@@ -2,8 +2,6 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![Python](https://img.shields.io/badge/Python-3.12-blue.svg)](requirements.txt) [![CI](https://github.com/MOULAYID/order-to-cash-exception-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/MOULAYID/order-to-cash-exception-lab/actions/workflows/ci.yml)
 
-**Portfolio project by [Moulay Idris DAOUADI](https://github.com/MOULAYID).**
-
 **From operational symptoms to evidence, requirements, controlled action and verification.**
 
 A recruiter-ready Business Analysis + Analytics Engineering portfolio project for a fictional B2B distributor, Flowline Distribution. This is a documented simulation — no client engagement, production operation, actual savings or real personal data.
